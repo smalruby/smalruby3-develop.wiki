@@ -54,6 +54,7 @@ Mesh v2は、Smalruby 3.0のMesh拡張機能をAWS AppSync (GraphQL) バック�
 | **NodeStatus** | Nodeが報告した最新のデータ集合 |
 | **SensorData** | key-valueペアの単一データ項目 |
 | **Event** | Nodeが発火する通知ペイロード |
+| **MeshMessage** | すべてのメッセージタイプ（NodeStatus、BatchEvent、GroupDissolve）を包括する統合型 |
 
 ### 性能要件
 
@@ -549,6 +550,7 @@ npx cdk destroy --context stage=stg
 - **infra/mesh-v2/README.md**: プロジェクト概要
 - **infra/mesh-v2/docs/DEPLOYMENT.md**: 詳細なデプロイ手順
 - **infra/mesh-v2/docs/api-reference.md**: GraphQL API完全リファレンス
+  - **注**: Issue #500 の修正により、Subscription が `onMessageInGroup` に統合されました。詳細は api-reference.md を参照してください
 - **infra/mesh-v2/docs/architecture.md**: システムアーキテクチャ詳細
 - **infra/mesh-v2/examples/javascript-client/**: JavaScriptクライアント実装例
 
